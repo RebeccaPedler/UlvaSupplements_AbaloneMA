@@ -939,6 +939,9 @@ mydata %>%
 ### Save cleaned data for meta-analysis
 write_csv(mydata, here("Data", "cleaned_data_for_meta_analysis.csv"))
 
+# Record session information for reproducibility
+sessionInfo()                                     
+
 ### End of script ###
 
 ### NEXT ###: Use cleaned data from the output file *"cleaned_data_for_meta_analysis.csv"* to calculate effect sizes (lnRR).
