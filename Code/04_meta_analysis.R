@@ -1378,6 +1378,41 @@ write_csv(mlmr_coefs,  here("Outputs", "MLMR_coefficients.csv"))
 write_csv(mlmr_glance, here("Outputs", "MLMR_model_summary.csv"))
 
 # Record session information for reproducibility
-sessionInfo()                                     
+sessionInfo()
+
+# R version 4.6.2 (2026-10-29 ucrt)
+# Platform: x86_64-w64-mingw32/x64
+# Running under: Windows 11 x64 (build 26200)
+
+# Matrix products: default
+# LAPACK version 3.12.1
+
+# locale:
+# [1] LC_COLLATE=English_Australia.utf8  LC_CTYPE=English_Australia.utf8    LC_MONETARY=English_Australia.utf8 LC_NUMERIC=C                       LC_TIME=English_Australia.utf8    
+
+# time zone: Australia/Adelaide
+# tzcode source: internal
+
+# attached base packages:
+# [1] grid      stats     graphics  grDevices utils     datasets  methods   base     
+
+# other attached packages:
+# [1] orchaRd_2.2.0           ggtext_0.2.0            devtools_2.5.1          usethis_3.2.1           car_3.1-5               carData_3.0-6           ggcorrplot_0.3.0       
+# [8] metafor_5.0-1           numDeriv_2016.8-1.1     metadat_1.4-0           Matrix_1.7-6            systemfonts_1.3.2       ragg_1.5.2              ggsankey_0.0.99999     
+# [15] patchwork_1.3.2         sf_1.1-4                rnaturalearthdata_1.0.0 rnaturalearth_1.2.0     lubridate_1.9.5         forcats_1.0.1           stringr_1.6.0          
+# [22] purrr_1.2.2             readr_2.2.0             tibble_3.3.1            ggplot2_4.0.5           tidyverse_2.0.0         tidyr_1.3.2             dplyr_1.2.1            
+# [29] here_1.0.2             
+
+# loaded via a namespace (and not attached):
+# [1] DBI_1.3.0          remotes_2.5.0      sandwich_3.1-1     rlang_1.2.0        magrittr_2.0.5     multcomp_1.4-30    otel_0.2.0         e1071_1.7-17       compiler_4.6.2    
+# [10] mgcv_1.9-4         reshape2_1.4.5     vctrs_0.7.3        pkgconfig_2.0.3    crayon_1.5.3       fastmap_1.2.0      ellipsis_0.3.3     labeling_0.4.3     utf8_1.2.6        
+# [19] markdown_2.0       sessioninfo_1.2.3  tzdb_0.5.0         ggbeeswarm_0.7.3   bit_4.6.0          xfun_0.57          cachem_1.1.0       litedown_0.9       parallel_4.6.2    
+# [28] R6_2.6.1           stringi_1.8.7      RColorBrewer_1.1-3 pkgload_1.5.2      estimability_1.5.1 Rcpp_1.1.1-1.1     zoo_1.8-15         splines_4.6.2      timechange_0.4.0  
+# [37] tidyselect_1.2.1   abind_1.4-8        codetools_0.2-20   curl_7.1.0         pkgbuild_1.4.8     plyr_1.8.9         lattice_0.23-1     withr_3.0.2        S7_0.2.2          
+# [46] coda_0.19-4.1      survival_3.8-12    units_1.0-1        proxy_0.4-29       xml2_1.5.2         pillar_1.11.1      KernSmooth_2.23-27 generics_0.1.4     vroom_1.7.1       
+# [55] rprojroot_2.1.1    mathjaxr_2.0-0     hms_1.1.4          commonmark_2.0.0   scales_1.4.0       xtable_1.8-8       class_7.3-24       glue_1.8.1         emmeans_2.0.4     
+# [64] tools_4.6.2        fs_2.1.0           mvtnorm_1.3-7      nlme_3.1-170       beeswarm_0.4.0     vipor_0.4.7        latex2exp_0.9.8    Formula_1.2-5      cli_3.6.6         
+# [73] textshaping_1.0.5  gtable_0.3.6       digest_0.6.39      classInt_0.4-11    TH.data_1.1-5      farver_2.1.2       memoise_2.0.1      lifecycle_1.0.5    gridtext_0.1.6    
+# [82] bit64_4.8.0        MASS_7.3-65    
 
 ### End of script ###
