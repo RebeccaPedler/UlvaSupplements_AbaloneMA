@@ -1377,4 +1377,7 @@ mlmr_glance <- do.call(rbind, lapply(mlmr_models, function(m) glance_rma(m[[3]],
 write_csv(mlmr_coefs,  here("Outputs", "MLMR_coefficients.csv"))
 write_csv(mlmr_glance, here("Outputs", "MLMR_model_summary.csv"))
 
+# Record session information for reproducibility
+sessionInfo()                                     
+
 ### End of script ###
