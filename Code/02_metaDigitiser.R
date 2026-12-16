@@ -1,6 +1,6 @@
 # Project: Feeding behaviour, growth performance and nutrient utilisation of abalone with dietary Ulva sp. supplementation: A meta-analysis 
 
-## Step2: Example script for extracting data from figures in original articles. 
+## Step 2: Example script for extracting data from figures in original articles. 
 
 ## Relevant figures were saved as image files and are stiored in "Data/figures_for_extraction" folder.
 ## They are loaded one by one via MetaDigitise package for manual extraction of relevant values.
