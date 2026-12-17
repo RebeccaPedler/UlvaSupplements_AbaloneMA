@@ -1,6 +1,6 @@
 # Project: Feeding behaviour, growth performance and nutrient utilisation of abalone with dietary Ulva sp. supplementation: A meta-analysis 
 
-## Step3: Data checking and summarising. 
+## Step 3: Data checking and summarising. 
 
 ## Working with the raw data for meta-analysis - main data set.
 
@@ -938,6 +938,40 @@ mydata %>%
 
 ### Save cleaned data for meta-analysis
 write_csv(mydata, here("Data", "cleaned_data_for_meta_analysis.csv"))
+
+# Record session information for reproducibility
+sessionInfo()
+
+# R version 4.6.2 (2026-10-29 ucrt)
+# Platform: x86_64-w64-mingw32/x64
+# Running under: Windows 11 x64 (build 26200)
+
+# Matrix products: default
+# LAPACK version 3.12.1
+
+# locale:
+# [1] LC_COLLATE=English_Australia.utf8  LC_CTYPE=English_Australia.utf8    LC_MONETARY=English_Australia.utf8 LC_NUMERIC=C                       LC_TIME=English_Australia.utf8    
+
+# time zone: Australia/Adelaide
+# tzcode source: internal
+
+# attached base packages:
+# [1] grid      stats     graphics  grDevices utils     datasets  methods   base     
+
+# other attached packages:
+# [1] systemfonts_1.3.2       ragg_1.5.2              ggsankey_0.0.99999      patchwork_1.3.2         sf_1.1-4                rnaturalearthdata_1.0.0 rnaturalearth_1.2.0    
+# [8] lubridate_1.9.5         forcats_1.0.1           stringr_1.6.0           purrr_1.2.2             readr_2.2.0             tibble_3.3.1            ggplot2_4.0.5          
+# [15] tidyverse_2.0.0         tidyr_1.3.2             dplyr_1.2.1             here_1.0.2             
+
+# loaded via a namespace (and not attached):
+# [1] gtable_0.3.6       xfun_0.57          devtools_2.5.1     remotes_2.5.0      tzdb_0.5.0         vctrs_0.7.3        tools_4.6.2        generics_0.1.4     parallel_4.6.2    
+# [10] curl_7.1.0         proxy_0.4-29       pkgconfig_2.0.3    KernSmooth_2.23-27 RColorBrewer_1.1-3 S7_0.2.2           lifecycle_1.0.5    compiler_4.6.2     farver_2.1.2      
+# [19] textshaping_1.0.5  litedown_0.9       usethis_3.2.1      class_7.3-24       pillar_1.11.1      crayon_1.5.3       ellipsis_0.3.3     classInt_0.4-11    cachem_1.1.0      
+# [28] sessioninfo_1.2.3  commonmark_2.0.0   tidyselect_1.2.1   stringi_1.8.7      labeling_0.4.3     rprojroot_2.1.1    fastmap_1.2.0      cli_3.6.6          magrittr_2.0.5    
+# [37] utf8_1.2.6         pkgbuild_1.4.8     e1071_1.7-17       withr_3.0.2        scales_1.4.0       bit64_4.8.0        timechange_0.4.0   ggtext_0.2.0       bit_4.6.0         
+# [46] otel_0.2.0         hms_1.1.4          memoise_2.0.1      markdown_2.0       rlang_1.2.0        gridtext_0.1.6     Rcpp_1.1.1-1.1     glue_1.8.1         DBI_1.3.0         
+# [55] xml2_1.5.2         pkgload_1.5.2      vroom_1.7.1        R6_2.6.1           fs_2.1.0           units_1.0-1       
+
 
 ### End of script ###
 

@@ -1,6 +1,6 @@
 # Project: Feeding behaviour, growth performance and nutrient utilisation of abalone with dietary Ulva sp. supplementation: A meta-analysis 
 
-## Step1: Example script for deduplicating references downloaded from Scopus and Web of Science (WoS) sources 
+## Step 1: Example script for deduplicating references downloaded from Scopus and Web of Science (WoS) sources 
 ### Note: Deduplication is based on Title field, after standardizing case and removing punctuation and extra spaces
 
 ## Install.packages(c("tidyverse", "here"))
