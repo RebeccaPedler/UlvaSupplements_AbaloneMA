@@ -339,7 +339,7 @@ Abstract- and full-text-screening records (bibliographic information and eligibi
 
 ## Citation
 
-Pedler RL, Bansemer MS, Harris JO, Crino OL. Feeding behaviour, growth performance and nutrient utilisation of abalone with dietary *Ulva* sp. supplementation: A systematic review and multi-level meta-analysis. *In preparation*.
+Pedler RL, Bansemer MS, Harris JO, Lagisz, M, Crino OL. Effect of dietary *Ulva* supplementation on feeding behaviour, nutrient utilisation, and growth of abalone: A systematic review and multi-level meta-analysis. *In preparation*.
 
 ## Contact
 
