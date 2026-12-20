@@ -275,7 +275,7 @@ Example workflow for extracting numerical data from published figures held in `D
 
 ### `Code/study_characteristics.R`
 
-Cleans and checks the raw dataset (missing values, coefficient-of-variation screening, identifier consistency, unit and proportion handling), summarises and visualises study characteristics (species, *Ulva* inclusion level, study duration, geographic distribution, publication year and type), and writes the cleaned dataset used for the meta-analysis.
+Cleans and checks the raw dataset, summarises and visualises study characteristics, and writes the cleaned dataset used for the meta-analysis.
 
 ### `Code/meta_analysis.R`
 
@@ -309,25 +309,25 @@ Model-output tables written by `meta_analysis.R`.
 
 ### `Outputs/MLMA_coefficients.csv`
 
-Coefficient-level estimates from the multi-level meta-analytic (pooled) models: the overall effect, the effect with the influential study S004 removed, the three outcome-category subgroups, and the nutrient-utilisation model with energy and protein deposition removed.
+Coefficient-level estimates from the multi-level meta-analytic models.
 
 ### `Outputs/MLMA_model_summary.csv`
 
-Model-level summaries for the same MLMA models: number of effect sizes, random-effect levels, variance components, total *I²*, heterogeneity tests, and fit statistics.
+Model-level summaries for the same MLMA models.
 
 ### `Outputs/MLMR_coefficients.csv`
 
-Coefficient-level estimates from the meta-regression models: species (as a fixed and a random effect), outcome category, and the *Ulva* dose, study-duration, and initial-size models, fitted overall and within each outcome category.
+Coefficient-level estimates from the meta-regression models.
 
 ### `Outputs/MLMR_model_summary.csv`
 
-Model-level summaries for the meta-regression models, including marginal *R²* and the test of moderators.
+Model-level summaries for the meta-regression models.
 
 ## Searches
 
 ### `Searches/primary_literature/`
 
-Bibliometric search exports from Web of Science Core Collection and SCOPUS (conducted 11 September 2025), together with the combined file and the deduplicated output used for screening.
+Bibliometric exports from Web of Science Core Collection and SCOPUS (conducted 11 September 2025), together with the combined file and the deduplicated output used for screening.
 
 ### `Searches/grey_literature/`
 
@@ -335,7 +335,7 @@ Search exports from BASE (Bielefeld Academic Search Engine; conducted 10 October
 
 ## Screening
 
-Abstract- and full-text-screening records (bibliographic information and eligibility outcomes for all records proceeding through each stage) are to be added to the `Screening/` folder.
+Abstract- and full-text-screening records (bibliographic information and eligibility outcomes for all records proceeding through each stage.
 
 ## Citation
 
