@@ -35,3 +35,5 @@ cat("Duplicates removed:", dim(df)[1] - dim(df_unique)[1], "\n")
 
 ##   Write deduplicated records to CSV file
 write.csv(df_unique, here("Searches/primary_literature", "WOS_and_SCOPUS_combined_11092025_cleaned.csv"), row.names = FALSE)
+
+### END OF SCRIPT ###
